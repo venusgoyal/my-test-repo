@@ -1,0 +1,5 @@
+L=int(input("ENTER THE LENGTH:"))
+B=int(input("ENTER THE BREATH:"))
+
+AREA_OF_RECTANGLE=L*B
+print(AREA_OF_RECTANGLE)
